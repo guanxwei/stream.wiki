@@ -68,5 +68,8 @@ https://github.com/guanxwei/stream/blob/master/core/src/test/java/org/stream/ass
 
 Another way to define a procedure, will be compiled to a graph like the json file. For defail please refer to the sample.
 ## Execution engine
+Currently two engines are provides in stream, DefaulEngine and AutoScheduleEngine.
+### DefultEngine
+### AutoScheduleEngine
 
 # What can be done on Stream
