@@ -1,1 +1,3 @@
-Description on how stream workflow is designed and the ability customers can extend
+# Why Stream
+# How Stream is implemented
+# What can be done on Stream
