@@ -18,13 +18,14 @@ Stream framework provides two kinds of approaches to define a procedure； 1）a
 Manual
 A graph(procedure) is constructed with below fields:
 #### graphName
-   The name of the graph(procedure), for example "PlaceOrderProcedure", which will be used by the workflow engine
-to find the graph when executing the procedure.
+    The name of the graph(procedure), for example "PlaceOrderProcedure", which will be used by the workflow engine to find the graph when executing the procedure.
 
 #### resourceType
     Is deprecated, should always be set as OBJECT.
+
 #### startNode
-    The entrance of the procedure, that is the first actiont to be done in the procedure.
+    The entrance of the procedure, that is the first actiont to be done in the procedure. Sjould be one of the nodes' nodeName in nodes field.
+
 #### defaultErrorNode
     The default eorror handle node, when anything wrong happens this action will be done(if the host node's error handle action is not specified).
 
@@ -33,6 +34,26 @@ to find the graph when executing the procedure.
 
 The nodes is composed with a list of nodes, the node is consturcted with below fields:
 
+#### nodeName
+    The name of node.
+#### activityClass
+    The action to done, a java class's name, the programe.
+#### successNode
+    What to do when the this node return ActivityResult.SUCCESS, should be another node's nodeName.
+#### failNode
+    What to do when the this node return ActivityResult.FAIL, should be another node's nodeName.
+#### suspendNode
+    What to do when the this node return ActivityResult.SUSPEND, should be another node's nodeName.
+#### checkNode
+    What to do when the this node return ActivityResult.UNKNOWN, should be another node's nodeName.
+#### asyncDependencies
+    Actions should be done asynchronously when executing the current node.
+#### intervals
+    Optional, only works when AutoScheduledEngine is used to execute the procedure. A list of integer.
+Used to specify the times to be delayed when the next time to be retryed(when the current node return SUSPENDE or UNKNOW).
+The auto schedule workflow engine will retry a node's action at most 24 times, that is customers could at most specify 24 elements in the list, 
+
+#### actorClass
 
 ### Notes
 * Procedure or graph definition file should be saved as a file with suffix .graph
