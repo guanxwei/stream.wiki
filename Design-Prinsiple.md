@@ -18,12 +18,23 @@ Stream framework provides two kinds of approaches to define a procedure； 1）a
 Manual
 A graph(procedure) is constructed with below fields:
 #### graphName
-#### resourceType
-#### startNode
-#### defaultErrorNode
-#### nodes
+   The name of the graph(procedure), for example "PlaceOrderProcedure", which will be used by the workflow engine
+to find the graph when executing the procedure.
 
-Notes
+#### resourceType
+    Is deprecated, should always be set as OBJECT.
+#### startNode
+    The entrance of the procedure, that is the first actiont to be done in the procedure.
+#### defaultErrorNode
+    The default eorror handle node, when anything wrong happens this action will be done(if the host node's error handle action is not specified).
+
+#### nodes
+    The actions to be done in the procedure.
+
+The nodes is composed with a list of nodes, the node is consturcted with below fields:
+
+
+### Notes
 * Procedure or graph definition file should be saved as a file with suffix .graph
 * The *.graph file should located with in folder src/main/resources/graph
 
