@@ -15,7 +15,7 @@ Stream framework provides two kinds of approaches to define a procedure； 1）a
 ### Json struct file
 > https://github.com/guanxwei/stream/blob/master/core/src/test/resources/graph/ComprehensiveWithAsyncNodeCanceledCase.graph
 
-Manual
+#### Manual
 A graph(procedure) is constructed with below fields:
 #### graphName
     The name of the graph(procedure), for example "PlaceOrderProcedure", which will be used by the workflow engine to find the graph when executing the procedure.
