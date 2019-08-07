@@ -14,7 +14,7 @@ Stream framework provides two kinds of approaches to define a procedure； 1）a
 
 ### Json struct file
 
-`{
+{
   "graphName":"comprehensive4",
   "resourceType":"OBJECT",
   "startNode":"node1",
@@ -49,7 +49,7 @@ Stream framework provides two kinds of approaches to define a procedure； 1）a
       "activityClass":"org.stream.core.test.base.FailTestActivity"
     }
   ]
-}`
+}
 ### Java model
 
 # What can be done on Stream
