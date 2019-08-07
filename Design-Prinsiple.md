@@ -1,6 +1,6 @@
 # Why Stream
 
-The only purpose why stream is created is that we want to make it easy to manage the code that you are developing for developer. Stream is sprited by the idea that programe can also be guided to the do work following a pre-recorded action list just like people using a note book or design document.
+The only purpose why stream is created is that we want to make it easy to manage the code that you are developing for developer. Stream is sprited by the idea that programe can also be guided to do the work following a pre-recorded action list just like people using a note book or design document.
 
 # How Stream is implemented
 
@@ -67,5 +67,6 @@ Not like activity class, actor class should always be a subclass of interface Ac
 https://github.com/guanxwei/stream/blob/master/core/src/test/java/org/stream/assemble/ProcedureTest.java
 
 Another way to define a procedure, will be compiled to a graph like the json file. For defail please refer to the sample.
+## Execution engine
 
 # What can be done on Stream
