@@ -56,12 +56,16 @@ The auto schedule workflow engine will retry a node's action at most 24 times, t
 
 #### actorClass
     Optional, only works when AutoScheduledEngine is used to execute the procedure. Like activityClass the java class's name.
-Not like activity class, actor class should always be a subclass of interface Actor. Will be automatically wrapped into a ActorActivity.
+Not like activity class, actor class should always be a subclass of interface Actor. Will be automatically wrapped into a ActorActivity instance.
 
 ### Notes
 * Procedure or graph definition file should be saved as a file with suffix .graph
 * The *.graph file should located with in folder src/main/resources/graph
 
 ### Java model
+>
+https://github.com/guanxwei/stream/blob/master/core/src/test/java/org/stream/assemble/ProcedureTest.java
+
+Another way to define a procedure, will be compiled to a graph like the json file. For defail please refer to the sample.
 
 # What can be done on Stream
