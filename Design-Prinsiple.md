@@ -16,10 +16,13 @@ Stream framework provides two kinds of approaches to define a procedure； 1）a
 > https://github.com/guanxwei/stream/blob/master/core/src/test/resources/graph/ComprehensiveWithAsyncNodeCanceledCase.graph
 
 Manual
-1. 
-2.
-3.
-4.
+A graph(procedure) is constructed with below fields:
+#### graphName
+#### resourceType
+#### startNode
+#### defaultErrorNode
+#### nodes
+
 Notes
 * Procedure or graph definition file should be saved as a file with suffix .graph
 * The *.graph file should located with in folder src/main/resources/graph
