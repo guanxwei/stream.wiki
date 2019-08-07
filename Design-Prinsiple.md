@@ -38,6 +38,7 @@ The nodes is composed with a list of nodes, the node is consturcted with below f
     The name of node.
 #### activityClass
     The action to done, a java class's name, the programe.
+    should always be a subclass of Activity or AsyncActivity.
 #### successNode
     What to do when the this node return ActivityResult.SUCCESS, should be another node's nodeName.
 #### failNode
@@ -49,11 +50,13 @@ The nodes is composed with a list of nodes, the node is consturcted with below f
 #### asyncDependencies
     Actions should be done asynchronously when executing the current node.
 #### intervals
-    Optional, only works when AutoScheduledEngine is used to execute the procedure. A list of integer.
+    Optional, only works when AutoScheduledEngine is used to execute the procedure. A list of integer in milliseconds.
 Used to specify the times to be delayed when the next time to be retryed(when the current node return SUSPENDE or UNKNOW).
-The auto schedule workflow engine will retry a node's action at most 24 times, that is customers could at most specify 24 elements in the list, 
+The auto schedule workflow engine will retry a node's action at most 24 times, that is customers could at most specify 24 elements in the list, if less than 24 elements are listed, then the last one will always be picked up as the delay period when the retry times exceeds the elements's size. FOr example [10, 100, 1000, 5000] is listed as the intervals, then the fifth and subsequent retry's delay will always be 5000 milliseconds.
 
 #### actorClass
+    Optional, only works when AutoScheduledEngine is used to execute the procedure. Like activityClass the java class's name.
+Not like activity class, actor class should always be a subclass of interface Actor. Will be automatically wrapped into a ActorActivity.
 
 ### Notes
 * Procedure or graph definition file should be saved as a file with suffix .graph
