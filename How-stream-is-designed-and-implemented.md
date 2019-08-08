@@ -18,11 +18,12 @@ Stream framework provides two kinds of approaches to define a procedure； 1）a
 > https://github.com/guanxwei/stream/blob/master/core/src/test/resources/graph/ComprehensiveWithAsyncNodeCanceledCase.graph
 
 #### Manual
-A graph(procedure) is constructed with several fields, like graphName, nodes, .etc, developers can refer to the
+A graph(procedure) is constructed with several fields, like graphName, nodes, .etc, developers can refer to the code in node configuration for detail.
 >
+https://github.com/guanxwei/stream/blob/master/core/src/main/java/org/stream/core/helper/NodeConfiguration.java
 
 #### graphName
-    The name of the graph(procedure), for example "PlaceOrderProcedure", which will be used by the workflow engine to find the graph when executing the procedure.
+  The name of the graph(procedure), for example "PlaceOrderProcedure", which will be used by the workflow engine to find the graph when executing the procedure.
 
 #### resourceType
     Is deprecated, should always be set as OBJECT.
