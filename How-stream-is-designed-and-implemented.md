@@ -8,7 +8,9 @@ Stream framework is briefly composed by two components: 1) Procedure definition 
 
 ## Procedure definition tool
 
-A procedure(the things that need to be done as a unit) which is technically abstract as a graph in java model is used to define the work task flows.
+A tool suite to define procedure and parse procedures into java language model. Procedure execution engines would follow the steps to complete the all the actions in the procedure.
+
+A procedure(the things that need to be done as a unit) which is technically abstracted as a graph in java model is used to define the work task flows.
 
 Stream framework provides two kinds of approaches to define a procedure； 1）a well designed json strcuct file ; 2) java programe language model.
 
@@ -16,7 +18,9 @@ Stream framework provides two kinds of approaches to define a procedure； 1）a
 > https://github.com/guanxwei/stream/blob/master/core/src/test/resources/graph/ComprehensiveWithAsyncNodeCanceledCase.graph
 
 #### Manual
-A graph(procedure) is constructed with below fields:
+A graph(procedure) is constructed with several fields, like graphName, nodes, .etc, developers can refer to the
+>
+
 #### graphName
     The name of the graph(procedure), for example "PlaceOrderProcedure", which will be used by the workflow engine to find the graph when executing the procedure.
 
@@ -61,6 +65,7 @@ Not like activity class, actor class should always be a subclass of interface Ac
 ### Notes
 * Procedure or graph definition file should be saved as a file with suffix .graph
 * The *.graph file should located with in folder src/main/resources/graph
+* The content should be a legal json object, please check them before pushing them to online environments.
 
 ### Java model
 >
