@@ -23,7 +23,7 @@ A graph(procedure) is constructed with several fields, like graphName, nodes, .e
 https://github.com/guanxwei/stream/blob/master/core/src/main/java/org/stream/core/helper/NodeConfiguration.java
 
 #### graphName
-  The name of the graph(procedure), for example "PlaceOrderProcedure", which will be used by the workflow engine to find the graph when executing the procedure.
+    The name of the graph(procedure), for example "PlaceOrderProcedure", which will be used by the workflow engine to find the graph when executing the procedure.
 
 #### resourceType
     Is deprecated, should always be set as OBJECT.
@@ -73,8 +73,13 @@ Not like activity class, actor class should always be a subclass of interface Ac
 https://github.com/guanxwei/stream/blob/master/core/src/test/java/org/stream/assemble/ProcedureTest.java
 
 Another way to define a procedure, will be compiled to a graph like the json file. For defail please refer to the sample.
+
 ## Execution engine
 Currently two engines are provides in stream, DefaultEngine and AutoScheduleEngine.
 ### DefaultEngine
-Suitable for the cases that 
+Suitable for the cases that the procedures that could be terminated at any point without any side-effect. It's simple and non-reentranced.
+
 ### AutoScheduleEngine
+A enhanced execution engine, supports to rerun temporary failure tasks. The engine depends several sub-modules to reserve task information and execution status. Stream framework only define the APIs it needs to operate the actions, users can extends the APIs themselves to fulfill their specific requirements.
+
+
