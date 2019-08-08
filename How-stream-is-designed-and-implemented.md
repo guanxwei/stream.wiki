@@ -82,4 +82,13 @@ Suitable for the cases that the procedures that could be terminated at any point
 ### AutoScheduleEngine
 A enhanced execution engine, supports to rerun temporary failure tasks. The engine depends several sub-modules to reserve task information and execution status. Stream framework only define the APIs it needs to operate the actions, users can extends the APIs themselves to fulfill their specific requirements.
 
+AutoScheduleEngine mainly depends on below infrustures, stream provides some default implement some not.
+1. Data persist layer object
+    Interface is provides, different users can implement them in different ways according to their own technical stack.
+1. Fifo queue and delay queue
+    Interfaces are provides, a redis cluster based implement is also provided, users are encourated to implement them too.
+1. Events bus
+    A kafka based bus is also provides, so that the execution data can be analized in time.
+1. Exucution pool
+    Interface is defined, a java thread pool basdd implement is also provides.
 
